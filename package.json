@@ -1,0 +1,11 @@
+{
+  "name": "taxease-oitfs",
+  "version": "1.0.0",
+  "description": "TaxEase – Online Income Tax Filing System (Unified Full-Stack Runner)",
+  "scripts": {
+    "start": "node start.js",
+    "dev": "node dev.js",
+    "build": "npm --prefix frontend run build",
+    "test": "npm --prefix backend test"
+  }
+}
